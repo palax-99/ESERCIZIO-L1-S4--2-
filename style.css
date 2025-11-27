@@ -1,0 +1,59 @@
+header {
+  color: white;
+  background-color: #006b88;
+  text-align: center;
+  padding: 24px;
+  margin: 16px;
+}
+body {
+  margin: 0;
+  background-image: url("./assets/img/sfondo.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+header li a {
+  text-decoration: none;
+  color: white;
+}
+header li {
+  list-style: none;
+}
+h2 {
+  color: black;
+}
+main {
+  margin: 16px;
+  background-color: white;
+  padding: 16px;
+}
+.structure {
+  color: #9ca49f;
+  font-size: x-small;
+}
+span {
+  color: #aa2072;
+}
+code {
+  background: #ddddde;
+  border: gray 1.5px solid;
+  border-radius: 4px;
+  padding-inline: 4px;
+}
+thead {
+  background-color: #3367cd;
+  color: #ffffff;
+}
+.colortable {
+  background-color: #f7f7f7;
+}
+form h4 {
+  margin-left: 35%;
+  color: #313136;
+}
+form {
+  background-color: #e7e4e5;
+}
+.structurediv {
+  background-color: #e1e6e7;
+}
